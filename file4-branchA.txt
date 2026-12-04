@@ -1,1 +1,2 @@
 This is file4 from branchA..
+Good Night from branchA..
